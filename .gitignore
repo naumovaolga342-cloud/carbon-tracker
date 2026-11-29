@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+database.db
+*.sqlite3
+static/uploads/*
+!static/uploads/.gitkeep
+dataset/*/*.jpg
+dataset/*/*.jpeg
+dataset/*/*.png
+models/*.h5
+models/*.keras
+models/*.pt
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
